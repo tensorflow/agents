@@ -113,7 +113,7 @@ class Test(TestCommandBase):
       # Sets all GPUs to 1GB of memory. The process running the bulk of the unit
       # tests allocates all GPU memory because by default TensorFlow allocates
       # all GPU memory during initialization. This causes tests in
-      # run_seperately to fail with out of memory errors because they are run as
+      # run_separately to fail with out of memory errors because they are run as
       # a subprocess of the process holding the GPU memory.
       gpus = tf.config.experimental.list_physical_devices('GPU')
       for gpu in gpus:

@@ -64,7 +64,7 @@ class AsyncPolicySaver(object):
     if self._join_save_thread or not self._save_thread.is_alive():
       raise ValueError(
           "Saving thread in AsyncPolicySaver is not alive. Either "
-          "an exception has occured while saving, or the saver "
+          "an exception has occurred while saving, or the saver "
           "was closed."
       )
 
