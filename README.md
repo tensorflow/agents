@@ -270,3 +270,7 @@ If you use this code, please cite it as:
 ## Disclaimer
 
 This is not an official Google product.
+
+---
+
+*[Mukller](https://github.com/Mukller)*
