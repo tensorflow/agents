@@ -89,7 +89,9 @@ class GaussianPolicy(tf_policy.TFPolicy):
     )
 
     def _add_noise(action, distribution):
-      return action + distribution.sample(seed=seed_stream())
+      # Sample noise with the same batch shape as the action to ensure
+      # independent noise per batch element
+      return action + distribution.sample(sample_shape=tf.shape(action), seed=seed_stream())
 
     actions = tf.nest.map_structure(
         _add_noise, action_step.action, self._noise_distribution
